@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
@@ -14,3 +15,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the Oxlint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+=======
+# PasteAll-App
+PasteAll-App is a React-based application to create, edit, delete, and manage text notes, links, and code snippets. It uses Redux Toolkit for state management, React Router for navigation, and Local Storage for data persistence.
+>>>>>>> f25ac34a69bb73fe3fcdff083a3199afb91beb47
